@@ -46,7 +46,7 @@ export function Experience() {
                   </div>
                   <div className="flex shrink-0 items-center gap-3 font-mono text-xs text-secondary">
                     <span className="whitespace-nowrap">
-                      {role.start} — {role.end}
+                      {role.start} to {role.end}
                     </span>
                     {role.current && (
                       <span className="inline-flex items-center gap-1.5 rounded-full border border-success/40 bg-success/10 px-2.5 py-0.5 text-[10px] tracking-wide text-success uppercase">

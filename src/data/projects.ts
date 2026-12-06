@@ -27,7 +27,7 @@ export const projects: Project[] = [
     status: 'Live',
     title: 'Storefront refactor at 10M-user scale',
     description:
-      'Refactored a legacy jQuery storefront serving 10M users to React, and built the internal component library with Rollup and tree shaking — documented in Storybook and adopted across product teams.',
+      'Refactored a legacy jQuery storefront serving 10M users to React, and built the internal component library with Rollup and tree shaking. It was documented in Storybook and adopted across product teams.',
     outcomes: ['40% faster page load, recurring downtime removed', '~25% smaller shared bundle across products'],
     stack: ['React', 'Rollup', 'Storybook'],
     href: 'https://www.digikala.com',
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     slug: 'portfolio',
     kind: 'Personal project',
     status: 'In progress',
-    title: 'This site — an AI-assisted static build',
+    title: 'This site: an AI-assisted static build',
     description:
       'Statically exported Next.js portfolio built with Claude Code: a feature ledger that the test suite enforces, a Playwright responsive and accessibility harness, Cursor rules and Claude skills checked into the repo.',
     outcomes: ['Every feature tied to a tagged test', 'Responsive matrix from 320px to 1920px in CI'],
