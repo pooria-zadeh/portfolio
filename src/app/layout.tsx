@@ -21,11 +21,11 @@ const plexMono = IBM_Plex_Mono({
   display: 'swap',
 });
 
-const TITLE = `${site.name} — ${site.shortRole}`;
+const TITLE = `${site.name} | ${site.shortRole}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: TITLE, template: `%s — ${site.name}` },
+  title: { default: TITLE, template: `%s | ${site.name}` },
   description: site.summary,
   alternates: { canonical: '/' },
   openGraph: {

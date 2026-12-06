@@ -20,7 +20,7 @@ export const site = {
   resumeHref: '/Pooria-Rajabzadeh-Resume.pdf',
   /** Mirrors the résumé's Professional Summary — keep the two in sync. */
   summary:
-    'Full-stack software developer with 8+ years shipping web, mobile and platform products end to end, deep in React, Next.js and TypeScript with backend work in Nest.js, Node and Python. Owns reliability as much as features: builds the logging, dashboards and alerting that catch authentication failures before users report them, and has worked through tens of production incidents from detection to resolution. Uses AI development tooling — Claude Code, Cursor and Codex — daily, and builds the rules and automation that make it dependable for a whole team.',
+    'Full-stack software developer with 8+ years shipping web, mobile and platform products end to end, deep in React, Next.js and TypeScript with backend work in Nest.js, Node and Python. Owns reliability as much as features: builds the logging, dashboards and alerting that catch authentication failures before users report them, and has worked through tens of production incidents from detection to resolution. Uses AI development tooling (Claude Code, Cursor and Codex) daily, and builds the rules and automation that make it dependable for a whole team.',
   links: {
     github: 'https://github.com/lordpooria',
     linkedin: 'https://www.linkedin.com/in/pooria-rajabzadeh/',

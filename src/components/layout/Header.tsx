@@ -70,7 +70,7 @@ export function Header() {
         )}
       >
         <Container className="flex h-full items-center justify-between gap-4">
-          <a href="#top" className="flex min-h-10 min-w-0 items-center gap-3" aria-label={`${site.name} — home`}>
+          <a href="#top" className="flex min-h-10 min-w-0 items-center gap-3" aria-label={`${site.name}, home`}>
             <span
               aria-hidden
               className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-accent to-accent-2 font-mono text-xs font-bold text-on-accent shadow-glow"
